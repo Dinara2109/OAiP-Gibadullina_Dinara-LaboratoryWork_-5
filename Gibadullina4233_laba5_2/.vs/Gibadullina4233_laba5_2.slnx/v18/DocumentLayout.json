@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba5_gibadullina4233\\Gibadullina4233_laba5_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1ACD8AB-2959-4E76-9D70-F38A9732D88B}|Gibadullina4233_laba5_2\\Gibadullina4233_laba5_2.csproj|c:\\users\\\u0434\u0438\u043D\u0430\u0440\u0430\\onedrive\\desktop\\laba5_gibadullina4233\\gibadullina4233_laba5_2\\gibadullina4233_laba5_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1ACD8AB-2959-4E76-9D70-F38A9732D88B}|Gibadullina4233_laba5_2\\Gibadullina4233_laba5_2.csproj|solutionrelative:gibadullina4233_laba5_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba5_gibadullina4233\\Gibadullina4233_laba5_2\\Gibadullina4233_laba5_2\\Program.cs",
+              "RelativeDocumentMoniker": "Gibadullina4233_laba5_2\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0414\u0438\u043D\u0430\u0440\u0430\\OneDrive\\Desktop\\laba5_gibadullina4233\\Gibadullina4233_laba5_2\\Gibadullina4233_laba5_2\\Program.cs",
+              "RelativeToolTip": "Gibadullina4233_laba5_2\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T23:12:12.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

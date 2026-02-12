@@ -1,0 +1,14 @@
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\bin\Debug\net10.0\Gibadullina4233_laba5_1.exe
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\bin\Debug\net10.0\Gibadullina4233_laba5_1.deps.json
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\bin\Debug\net10.0\Gibadullina4233_laba5_1.runtimeconfig.json
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\bin\Debug\net10.0\Gibadullina4233_laba5_1.dll
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\bin\Debug\net10.0\Gibadullina4233_laba5_1.pdb
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.AssemblyInfoInputs.cache
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.AssemblyInfo.cs
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.csproj.CoreCompileInputs.cache
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.dll
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\refint\Gibadullina4233_laba5_1.dll
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.pdb
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\Gibadullina4233_laba5_1.genruntimeconfig.cache
+C:\Users\Динара\OneDrive\Desktop\laba5_gibadullina4233\Gibadullina4233_laba5_1\Gibadullina4233_laba5_1\obj\Debug\net10.0\ref\Gibadullina4233_laba5_1.dll
